@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#08111f">
+  <meta name="description" content="Android intelligence, updates, security news, and device insights.">
+  <title>Android Intelligents</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Android Intelligents home">
+      <span class="brand-mark">AI</span>
+      <span>Android Intelligents</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a class="nav-link active" href="#top">Home</a>
+      <a class="nav-link" href="#briefing">Briefing</a>
+      <a class="nav-link" href="#devices">Devices</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">DAILY ANDROID INTELLIGENCE</p>
+        <h1>Your Android world,<br><span>decoded.</span></h1>
+        <p class="hero-copy">The essential updates, security signals, and device intelligence you need—without the noise.</p>
+        <a class="primary-button" href="#briefing">Read today's briefing</a>
+      </div>
+      <div class="signal-card" aria-label="Android intelligence dashboard">
+        <div class="signal-header"><span>Intelligence signal</span><b>LIVE</b></div>
+        <div class="signal-orbit">
+          <span class="orbit orbit-one"></span>
+          <span class="orbit orbit-two"></span>
+          <strong>AI</strong>
+        </div>
+        <div class="signal-stats">
+          <div><span>Updates tracked</span><strong>24</strong></div>
+          <div><span>Security level</span><strong>Good</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="briefing" id="briefing">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">TODAY'S BRIEFING</p>
+          <h2>Android in focus</h2>
+        </div>
+        <button id="refresh" type="button">Refresh</button>
+      </div>
+      <div class="story-grid" id="stories"></div>
+    </section>
+
+    <section class="devices" id="devices">
+      <p class="eyebrow">DEVICE INTELLIGENCE</p>
+      <h2>Know what's on your device</h2>
+      <div class="device-grid">
+        <article><span>01</span><h3>System health</h3><p>Keep software current and remove unnecessary background activity.</p></article>
+        <article><span>02</span><h3>Security posture</h3><p>Review permissions, Play Protect, and lock-screen protections regularly.</p></article>
+        <article><span>03</span><h3>Privacy controls</h3><p>Audit account access and app permissions with a clear monthly routine.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="#"><span class="brand-mark">AI</span><span>Android Intelligents</span></a>
+    <p>Independent Android insights.</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

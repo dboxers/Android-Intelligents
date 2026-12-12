@@ -1,0 +1,1 @@
+# Android Intelligents release rules
