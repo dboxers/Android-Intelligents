@@ -48,3 +48,4 @@ tasks.register<Copy>("copyWebApp") {
 tasks.named("preBuild") {
     dependsOn("copyWebApp")
 }
+./gradlew :app:compileDebugKotlin --console=plain
